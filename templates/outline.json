@@ -1,0 +1,25 @@
+{
+  "case_id": "string",
+  "paper_title": "string",
+  "main_line": {
+    "research_question": "论文要解决的问题",
+    "method": "核心做法",
+    "key_results": ["关键证据1（对应图/表）", "关键证据2"],
+    "conclusion": "结论",
+    "limitations": "限制"
+  },
+  "pages": [
+    {
+      "id": "P1",
+      "type": "title | claim | method | results | conclusion | limitations",
+      "claim": "一句话页级主张",
+      "bullets": ["可讲述短语 ≤5 条，不删科学限定语"],
+      "evidence": [
+        {"type": "figure | table | section | data", "ref": "Fig. 3", "page": 5, "verbatim": "原文关键句/数字（可选）"}
+      ],
+      "speaker_note": "过渡/强调/被问补充（不重复页面文字）",
+      "source": "Section 3.2, page 5"
+    }
+  ],
+  "note": "标题页(type=title)可无证据；其余页必须有证据且引用真实存在。数字/单位逐字来自论文。"
+}
